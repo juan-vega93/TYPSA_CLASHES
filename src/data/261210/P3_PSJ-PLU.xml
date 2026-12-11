@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 
-<exchange xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" units="m" filename="100021-JYS01-000-ZZZ-MBM-BIM-E4-000100.nwd" filepath="Q:\4-SHRD\4-2-COOR\4-2-1-GEOM\NWDS">
+<exchange xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" units="m" filename="" filepath="">
   <batchtest name="Report" internal_name="Report" units="m">
     <clashtests>
       <clashtest name="P3_PSJ-PLU" test_type="clearance" status="ok" tolerance="0.025" merge_composites="0">
         <linkage mode="none"/>
         <left>
-          <clashselection selfintersect="0" primtypes="1090519041">
+          <clashselection selfintersect="0" primtypes="1">
             <locator>lcop_selection_set_tree/Disciplinas/PSJ</locator>
           </clashselection>
         </left>
         <right>
-          <clashselection selfintersect="0" primtypes="1459617793">
+          <clashselection selfintersect="0" primtypes="1">
             <locator>lcop_selection_set_tree/Disciplinas/PLU</locator>
           </clashselection>
         </right>
         <rules/>
-        <summary total="58" new="5" active="0" reviewed="0" approved="0" resolved="53">
+        <summary total="58" new="0" active="5" reviewed="0" approved="0" resolved="53">
           <testtype>De espacio libre</testtype>
           <teststatus>Aceptar</teststatus>
         </summary>
         <clashresults>
-          <clashresult name="Conflicto19" guid="da77d889-f12b-461e-a4ba-f2472e11b71b" status="new" distance="0.000000337">
-            <resultstatus>Nuevo</resultstatus>
+          <clashresult name="Conflicto19" guid="da77d889-f12b-461e-a4ba-f2472e11b71b" status="active" distance="0.000000337">
+            <resultstatus>Activo</resultstatus>
             <clashpoint>
               <pos3f x="229862.094" y="8183491.842" z="2328.288"/>
             </clashpoint>
@@ -119,7 +119,7 @@
                   </smarttag>
                   <smarttag>
                     <name>Elemento Nombre de archivo de origen</name>
-                    <value>100021-JYS01-000-ZZZ-MBM-PLU-E3-000010_desenlazado_desenlazado.rvt</value>
+                    <value>100021-JYS01-000-ZZZ-MBM-PLU-E4-000010_desenlazado.rvt</value>
                   </smarttag>
                   <smarttag>
                     <name>Componente Área</name>
@@ -185,8 +185,8 @@
               </clashobject>
             </clashobjects>
           </clashresult>
-          <clashresult name="Conflicto20" guid="4accdddf-ddd1-4a66-8ba0-c523cd4d4eb7" status="new" distance="0.000000979">
-            <resultstatus>Nuevo</resultstatus>
+          <clashresult name="Conflicto20" guid="4accdddf-ddd1-4a66-8ba0-c523cd4d4eb7" status="active" distance="0.000000979">
+            <resultstatus>Activo</resultstatus>
             <clashpoint>
               <pos3f x="229892.122" y="8183519.460" z="2329.568"/>
             </clashpoint>
@@ -283,7 +283,7 @@
                   </smarttag>
                   <smarttag>
                     <name>Elemento Nombre de archivo de origen</name>
-                    <value>100021-JYS01-000-ZZZ-MBM-PLU-E3-000010_desenlazado_desenlazado.rvt</value>
+                    <value>100021-JYS01-000-ZZZ-MBM-PLU-E4-000010_desenlazado.rvt</value>
                   </smarttag>
                   <smarttag>
                     <name>Componente Área</name>
@@ -349,8 +349,8 @@
               </clashobject>
             </clashobjects>
           </clashresult>
-          <clashresult name="Conflicto21" guid="9a1674cb-958c-4bd4-b127-c7dc959bb024" status="new" distance="0.000000979">
-            <resultstatus>Nuevo</resultstatus>
+          <clashresult name="Conflicto21" guid="9a1674cb-958c-4bd4-b127-c7dc959bb024" status="active" distance="0.000000979">
+            <resultstatus>Activo</resultstatus>
             <clashpoint>
               <pos3f x="229892.122" y="8183519.460" z="2329.568"/>
             </clashpoint>
@@ -447,7 +447,7 @@
                   </smarttag>
                   <smarttag>
                     <name>Elemento Nombre de archivo de origen</name>
-                    <value>100021-JYS01-000-ZZZ-MBM-PLU-E3-000010_desenlazado_desenlazado.rvt</value>
+                    <value>100021-JYS01-000-ZZZ-MBM-PLU-E4-000010_desenlazado.rvt</value>
                   </smarttag>
                   <smarttag>
                     <name>Componente Área</name>
@@ -513,8 +513,8 @@
               </clashobject>
             </clashobjects>
           </clashresult>
-          <clashresult name="Conflicto22" guid="d435df3b-cefc-4d4a-ae12-0fff61dcad84" status="new" distance="0.00000804">
-            <resultstatus>Nuevo</resultstatus>
+          <clashresult name="Conflicto22" guid="d435df3b-cefc-4d4a-ae12-0fff61dcad84" status="active" distance="0.00000804">
+            <resultstatus>Activo</resultstatus>
             <clashpoint>
               <pos3f x="229872.911" y="8183500.104" z="2329.698"/>
             </clashpoint>
@@ -611,7 +611,7 @@
                   </smarttag>
                   <smarttag>
                     <name>Elemento Nombre de archivo de origen</name>
-                    <value>100021-JYS01-000-ZZZ-MBM-PLU-E3-000010_desenlazado_desenlazado.rvt</value>
+                    <value>100021-JYS01-000-ZZZ-MBM-PLU-E4-000010_desenlazado.rvt</value>
                   </smarttag>
                   <smarttag>
                     <name>Componente Área</name>
@@ -677,8 +677,8 @@
               </clashobject>
             </clashobjects>
           </clashresult>
-          <clashresult name="Conflicto23" guid="b9ecf111-d4e1-4e4a-8ee3-46548fa45a40" status="new" distance="0.00000804">
-            <resultstatus>Nuevo</resultstatus>
+          <clashresult name="Conflicto23" guid="b9ecf111-d4e1-4e4a-8ee3-46548fa45a40" status="active" distance="0.00000804">
+            <resultstatus>Activo</resultstatus>
             <clashpoint>
               <pos3f x="229872.911" y="8183500.104" z="2329.698"/>
             </clashpoint>
@@ -775,7 +775,7 @@
                   </smarttag>
                   <smarttag>
                     <name>Elemento Nombre de archivo de origen</name>
-                    <value>100021-JYS01-000-ZZZ-MBM-PLU-E3-000010_desenlazado_desenlazado.rvt</value>
+                    <value>100021-JYS01-000-ZZZ-MBM-PLU-E4-000010_desenlazado.rvt</value>
                   </smarttag>
                   <smarttag>
                     <name>Componente Área</name>
